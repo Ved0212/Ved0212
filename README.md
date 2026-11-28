@@ -8,9 +8,9 @@
 
 <!-- Typing Animation -->
 <p align="center">
-  <a href="https://github.com/Pradyum2524">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00CED1&center=true&vCenter=true&width=600&lines=Machine+Learning+Enthusiast;Frontend+%26+Backend+Developer;Tech+Explorer+%7C+Problem+Solver;B.Tech+in+Computer+Science" alt="Typing SVG" />
-  </a>
+  <img src="https://img.shields.io/badge/Focus-SAS%20Administration-00CED1?style=for-the-badge&logo=sas&logoColor=white" alt="Focus: SAS Administration" />
+  <img src="https://img.shields.io/badge/Currently%20Learning-SAS%20Viya%20%26%20Platform%20Administration-1E90FF?style=for-the-badge" alt="Currently Learning: SAS Viya and Platform Administration" />
+  <img src="https://img.shields.io/badge/Role-SAS%20Administrator-7B68EE?style=for-the-badge&logo=sas&logoColor=white" alt="Role: SAS Administrator" />
 </p>
 
 
@@ -18,8 +18,8 @@
 
 ## 👨‍💻 About Me  
 
-- 🌱 Currently learning **Full-Stack Development (Frontend + Backend)**  
-- 💬 Ask me about **Java, ReactJS, JavaScript, HTML/CSS, Bootstrap, DBMS, HSQL, GCP**  
+- 🌱 Currently learning **SAS Administrator | SAS 9.4 | Linux , Metadata, A**  
+- 💬 Ask me about ** SAS Viya 9.4, SAS Metadata Server Java, ReactJS, JavaScript, HTML/CSS, Bootstrap, DBMS, HSQL, GCP**  
 - 📫 Reach me at: **pradyum.parmar2524@gmail.com**  
 - 📄 More about me on: [LinkedIn Profile](https://www.linkedin.com/in/pradyum-parmar-621081218/)  
 
@@ -36,7 +36,7 @@
 ## 🚀 Languages and Tools  
 <p align="left"> 
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,react,vscode,nodejs,jquery,js,html,css,github,figma,bootstrap" />
+    <img src="https://skillicons.dev/icons?i=aws,azure,git,react,vscode,nodejs,jquery,js,html,css,github,figma,bootstrap,linux," />
   </a> 
 </p>
 
@@ -47,11 +47,6 @@
   <img src="https://github-readme-stats.vercel.app/api?username=Ved0212&show_icons=true&theme=tokyonight" alt="stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ved0212&theme=tokyonight" alt="streak" />
 </p>
-
----
-## ✍️ Latest Blog Posts  
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
 
 ---
 
@@ -68,10 +63,6 @@
   <img src="https://komarev.com/ghpvc/?username=Pradyum2524&style=for-the-badge&color=00CED1" alt="Visitor Count"/>
 </p>
 
-## 📈 GitHub Activity Graph  
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ved0212&theme=react-dark&hide_border=true" alt="activity graph"/>
-</p>
 
 ---
 
