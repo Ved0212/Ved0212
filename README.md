@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me  
 
-- 🌱 Currently learning **SAS Administrator | SAS 9.4 | Linux , Metadata, A**  
+- 🌱 Currently learning **SAS Administrator | SAS 9.4 | Linux , Metadata, Azure , AWS **  
 - 💬 Ask me about ** SAS Viya 9.4, SAS Metadata Server Java, ReactJS, JavaScript, HTML/CSS, Bootstrap, DBMS, HSQL, GCP**  
 - 📫 Reach me at: **pradyum.parmar2524@gmail.com**  
 - 📄 More about me on: [LinkedIn Profile](https://www.linkedin.com/in/pradyum-parmar-621081218/)  
